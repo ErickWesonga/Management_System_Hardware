@@ -58,6 +58,7 @@ def register(request):
 @csrf_protect
 @api_view(["POST"])
 @permission_classes([AllowAny])
+
 def login_customer(request):
     serializer = LoginSerializer(data=request.data)
     if not serializer.is_valid():
